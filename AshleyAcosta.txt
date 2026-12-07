@@ -1,0 +1,3 @@
+Name: Ashley Acosta
+Fun Fact is that I speak English, Spanish and some French.
+One advantage of using git is that it saves a history of changes and makes team collaboration easier.
