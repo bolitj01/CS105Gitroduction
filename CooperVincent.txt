@@ -1,0 +1,3 @@
+Cooper Vincent
+fun fact: I have 3 younger brothers
+An advantage of git is the ability to have several people contribute to a project simultaneously with their own copies and eventually add it to the main project
